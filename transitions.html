@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dropdown Menu with Transitions</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0b6623;
+    padding: 10px 20px;
+}
+
+.navbar ul {
+    list-style: none;
+    white-space: nowrap;
+}
+
+.navbar ul li {
+    display: inline-block;
+    position: relative;
+}
+
+.navbar ul li a {
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    background-color: #228B22;
+}
+
+
+.navbar ul li ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 200px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    border: 1px solid #ccc;
+}
+
+.navbar ul li ul li {
+    display: block;
+}
+
+.navbar ul li ul li a {
+    color: black;
+    padding: 10px;
+}
+
+.navbar ul li:hover ul {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    <ul>
+        <li>
+            <a href="#">COURSES</a>
+            <ul>
+                <li><a href="#">DSA to Development</a></li>
+                <li><a href="#">FOR</a></li>
+                <li><a href="#">FOR STUDENTS</a></li>
+                <li><a href="#">FULL STACK DEVELOPMENT</a></li>
+                <li><a href="#">ALL COURSES</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">Placement</a>
+            <ul>
+                <li><a href="#">Placement Prep with DSA</a></li>
+                <li><a href="#">Tech Interview 101</a></li>
+                <li><a href="#">DSA to Development</a></li>
+                <li><a href="#">DSA-Self Paced</a></li>
+                <li><a href="#">System Design</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">Data Science</a>
+            <ul>
+                <li><a href="#">Data Science & ML</a></li>
+                <li><a href="#">Data Science Training</a></li>
+                <li><a href="#">Data Analytics Live</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">GATE</a>
+            <ul>
+                <li><a href="#">GATE CS</a></li>
+                <li><a href="#">GATE DA</a></li>
+                <li><a href="#">GATE EC</a></li>
+                <li><a href="#">GATE ISRO</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+</body>
+</html>
